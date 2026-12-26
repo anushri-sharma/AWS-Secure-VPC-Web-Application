@@ -1,5 +1,5 @@
-# AWS Production-Style VPC Project
-## Secure Application Deployment Across Public and Private Subnets
+
+# AWS Secure Application Deployment Across Public and Private Subnets
 
 > **AWS | VPC | EC2 | Application Load Balancer | Auto Scaling | Bastion Host**
 
@@ -36,6 +36,9 @@ Update this section only after you have personally built and tested the relevant
 ---
 
 ## 2. Architecture
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9368f9ef-06cb-4ccc-9cb9-614c6a3d3e2a" />
+
 
 ```text
                          INTERNET USERS
@@ -377,30 +380,7 @@ Do not deliberately disrupt a shared or production environment. Perform failure 
 
 ---
 
-## 7. Testing checklist
-
-Record your actual results and evidence. Do not mark a test complete until you have performed it.
-
-| Test | Expected result | Actual result |
-|---|---|---|
-| VPC created | Custom VPC exists | Not tested |
-| Subnet placement | Two public and two private subnets across two AZs | Not tested |
-| Public routing | Public route table points to IGW | Not tested |
-| Private routing | Private route table points to NAT, if configured | Not tested |
-| EC2 placement | App instances are in private subnets | Not tested |
-| Public IP check | App instances have no public IP | Not tested |
-| Security-group check | App port accepts traffic from ALB SG only | Not tested |
-| Target health | Intended targets become healthy | Not tested |
-| ALB access | Test page loads using ALB DNS | Not tested |
-| Health-check test | Unhealthy target stops receiving traffic | Not tested |
-| Auto Scaling test | Replaced instance is launched when configured | Not tested |
-| Cleanup | Lab resources are deleted and checked | Not tested |
-
-Replace `Not tested` with `Passed`, `Failed` or a short evidence note only after testing.
-
----
-
-## 8. Troubleshooting guide
+## 7. Troubleshooting guide
 
 | Problem | Possible cause | What to check |
 |---|---|---|
@@ -439,7 +419,7 @@ ip route
 
 ---
 
-## 9. Cost management and cleanup
+## 8. Cost management and cleanup
 
 ### Before starting
 
