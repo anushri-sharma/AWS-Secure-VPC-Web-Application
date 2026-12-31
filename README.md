@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Project overview overeiee
+## 1. Project overview 
 
 This project demonstrates how to design a secure, highly available AWS network and deploy a simple web application on EC2 instances in private subnets.
 
