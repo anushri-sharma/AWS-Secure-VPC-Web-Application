@@ -41,7 +41,6 @@ Update this section only after you have personally built and tested the relevant
 
 
 
-> This is a conceptual diagram. In an actual implementation, create a NAT Gateway in each Availability Zone if you require resilient, zone-independent outbound connectivity. NAT Gateways have ongoing charges.
 
 ### Traffic flow
 
