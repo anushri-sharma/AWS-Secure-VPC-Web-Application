@@ -40,50 +40,6 @@ Update this section only after you have personally built and tested the relevant
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9368f9ef-06cb-4ccc-9cb9-614c6a3d3e2a" />
 
 
-```text
-                         INTERNET USERS
-                               |
-                               v
-                     Internet Gateway (IGW)
-                               |
-              +--------------------------------+
-              |          AWS VPC               |
-              |                                |
-              |       PUBLIC SUBNETS           |
-              |                                |
-              |   +------------------------+   |
-              |   | Application Load       |   |
-              |   | Balancer (ALB)         |   |
-              |   +-----------+------------+   |
-              |               |                |
-              |   +-----------+------------+   |
-              |   | Bastion Host            |   |
-              |   | (restricted admin)      |   |
-              |   +------------------------+   |
-              |                                |
-              |   PRIVATE SUBNETS              |
-              |                                |
-              |   +------------------------+   |
-              |   | EC2 App Instance       |   |
-              |   | Availability Zone A    |   |
-              |   +------------------------+   |
-              |                                |
-              |   +------------------------+   |
-              |   | EC2 App Instance       |   |
-              |   | Availability Zone B    |   |
-              |   +------------------------+   |
-              |                                |
-              |   Auto Scaling Group           |
-              |   Target Group + Health Checks |
-              |                                |
-              |   NAT Gateway in public subnet |
-              +--------------------------------+
-                               |
-                               v
-                            INTERNET
-                    (outbound from private
-                       subnet resources)
-```
 
 > This is a conceptual diagram. In an actual implementation, create a NAT Gateway in each Availability Zone if you require resilient, zone-independent outbound connectivity. NAT Gateways have ongoing charges.
 
